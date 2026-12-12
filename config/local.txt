@@ -9,3 +9,4 @@ CCTV-4,http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&au
 CCTV-4,http://116.237.170.51:7788/608807419$!
 CCTV-9,http://112.27.5.218:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0$!
 CCTV-9,https://xykt-fix.github.io/Y77.m3u8$!
+CCTV-6,http://74.91.26.218:82/live/cctv6hd.m3u8$!
